@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="../assets/style.css">
 <meta property="og:title" content="Open Vocal Studio">
 <meta property="og:description" content="A complete, free lead-vocal channel for Windows. VST3 plus standalone app.">
-<meta property="og:image" content="https://aloomens.github.io/assets/img/open-vocal-studio.png">
+<meta property="og:image" content="https://aloomens.github.io/assets/img/open-vocal-studio.png?v=1.3.11">
 </head>
 <body class="p-vocal">
 <header class="topbar">
@@ -35,12 +35,12 @@
       <a class="btn" href="https://github.com/aloomens/open-vocal-studio">Source code on GitHub</a>
       <span class="note">Get the <code>-win64.zip</code> from the latest release.</span>
     </div>
-    <p class="beta-note">Linux: an experimental <a href="https://github.com/aloomens/open-vocal-studio/releases/tag/v1.3.2-linux-beta">Linux beta</a> (VST3, LV2 and the standalone app) is available. Testers welcome: tell us how it works in the <a href="https://github.com/aloomens/open-vocal-studio/discussions/1">Linux beta discussion</a>.</p>
+    <p class="beta-note">Linux: an experimental <a href="https://github.com/aloomens/open-vocal-studio/releases/tag/v1.3.11-linux-beta">Linux beta</a> (VST3, LV2 and the standalone app) is available. Testers welcome: tell us how it works in the <a href="https://github.com/aloomens/open-vocal-studio/discussions/1">Linux beta discussion</a>.</p>
   </div>
 
   <div class="wrap">
     <figure class="shot">
-      <img src="../assets/img/open-vocal-studio.png" alt="Open Vocal Studio: the plugin window with the CLEAN, PITCH, TONE, TONE EQ, DYNAMICS, OUTPUT and SPACE sections" width="1200" height="720">
+      <img src="../assets/img/open-vocal-studio.png?v=1.3.11" alt="Open Vocal Studio: the plugin window with the CLEAN, PITCH, TONE, TONE EQ, DYNAMICS, OUTPUT and SPACE sections" width="1200" height="720">
       <figcaption>Everything on one screen: clean, pitch, tone, EQ, dynamics, output and space.</figcaption>
     </figure>
   </div>
@@ -57,7 +57,7 @@
 
   <section class="wrap" aria-labelledby="chain">
     <h2 id="chain">What it does</h2>
-    <p class="lead">The voice is processed in mono, as a voice is a mono source; the doubler, delay and reverb are stereo around it. A true-peak limiter at the end keeps it from ever clipping.</p>
+    <p class="lead">The voice is processed in mono, as a voice is a mono source; the doubler, delay and reverb are stereo around it. A true-peak limiter at the end keeps it from ever clipping. Every section has an ON switch, so you can hear what it does; its settings are kept while it's off.</p>
     <div class="grid">
       <div class="card"><h3>Clean</h3><ul>
         <li><b>Denoise</b>: removes noise, hum, hiss, room tone and headphone bleed. In Mix mode it runs DeepFilterNet3, a neural network, with its own fast streaming engine (under 4 % of one CPU core). A voice guard keeps long sung notes from thinning.</li>
@@ -69,9 +69,9 @@
         <li>Key and scale set by ANALYZE (or by hand), including major, minor, pentatonic, blues and modes. Turn individual notes off.</li>
       </ul></div>
       <div class="card"><h3>Tone</h3><ul>
-        <li><b>Resonance</b> turns down narrow ringing regions only while they ring.</li>
+        <li><b>Resonance</b> turns down narrow ringing peaks above 1.2 kHz only while they ring.</li>
         <li><b>Smooth</b> softens a harsh 2–5 kHz edge; <b>De-ess</b> works on S sounds only.</li>
-        <li><b>Consonant</b> softens hard K and T clicks; <b>Breath</b> lowers breaths between phrases; <b>Air</b> adds sheen.</li>
+        <li><b>Consonant</b> softens hard K and T clicks; <b>Breath</b> turns breaths between phrases down by up to 20 dB; <b>Air</b> adds sheen.</li>
       </ul></div>
       <div class="card"><h3>Tone EQ</h3><p>Nine bands from 63 Hz to 12.5 kHz. ANALYZE fits them toward the curve of a finished lead vocal (80 % of the difference, at most ±6 dB per band). Edit them afterwards, or scale them all with EQ Amount.</p></div>
       <div class="card k-dyn"><h3>Dynamics</h3><ul>
@@ -128,7 +128,7 @@
     <table class="specs">
       <tr><th>System</th><td>Windows, 64-bit. Any VST3 host; the app supports ASIO and Windows audio. Linux (beta): 64-bit, glibc 2.38 or newer (Ubuntu 24.04 or later); VST3, LV2 and an app for ALSA or JACK.</td></tr>
       <tr><th>Latency</th><td>Mix mode about 167 ms; Track mode 5.8 ms (55 ms with pitch correction). Always reported to your DAW.</td></tr>
-      <tr><th>Presets</th><td>Natural Polish, Pop Lead, Intimate Ballad, Rock Lead, Spoken Word and Tracking (Low Latency). Save your own settings with your DAW's preset menu.</td></tr>
+      <tr><th>Presets</th><td>Natural Polish, Pop Lead, Intimate Ballad, Rock Lead, Spoken Word and Tracking (Low Latency). Save and Delete next to the preset box keep your own presets, shared by the app and the plugin. A preset holds the sound: it leaves Input, Output, Key, Scale, the note buttons and PROCESSED | ORIGINAL alone.</td></tr>
       <tr><th>First start</th><td>Windows SmartScreen may warn that the app is from an unknown publisher (it isn't code-signed): click More info → Run anyway.</td></tr>
       <tr><th>License</th><td>Free software under the GNU AGPLv3. Copyright © 2026 Al Oomens. Use it for anything; if you share it, include the source zip. No warranty. The neural denoiser uses the DeepFilterNet3 model (see the third-party notices in the download).</td></tr>
     </table>
