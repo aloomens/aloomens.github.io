@@ -5,7 +5,7 @@ The website for Al Oomens' free audio plugins: <https://aloomens.github.io>
 | Page | Product |
 |---|---|
 | [`/`](index.html) | Home: all three products |
-| [`/open-vocal-studio/`](open-vocal-studio/index.html) | [Open Vocal Studio](https://github.com/aloomens/open-vocal-studio): lead-vocal channel |
+| [`/open-vocal-studio/`](open-vocal-studio/index.html) | [Open Vocal Studio](https://github.com/aloomens/open-vocal-studio): vocal channel |
 | [`/clean-tone-studio/`](clean-tone-studio/index.html) | [Clean Tone Studio](https://github.com/aloomens/clean-tone-studio): clean guitar channel |
 | [`/open-mastering-studio/`](open-mastering-studio/index.html) | [Open Mastering Studio](https://github.com/aloomens/open-mastering-studio): mastering chain |
 
