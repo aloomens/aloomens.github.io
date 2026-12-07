@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Bass Studio: free bass channel plugin for Windows (VST3)</title>
+<meta name="description" content="A free bass channel for electric, acoustic and MIDI bass: cleanup, a note leveler and compressor, tone, harmonics for small speakers, a player's touch for MIDI bass, and a kick-aware pocket. VST3 plus standalone app.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<meta property="og:title" content="Open Bass Studio">
+<meta property="og:description" content="A free bass channel for electric, acoustic and MIDI bass. VST3 plus standalone app.">
+<meta property="og:image" content="https://aloomens.github.io/assets/img/open-bass-studio.png">
+</head>
+<body class="p-bass">
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../">Al Oomens <span>· audio plugins</span></a>
+    <nav class="nav" aria-label="Products">
+      <a href="../open-vocal-studio/">Open Vocal Studio</a>
+      <a href="../clean-tone-studio/">Clean Tone Studio</a>
+      <a href="../open-bass-studio/" aria-current="page">Open Bass Studio</a>
+      <a href="../open-drum-studio/">Open Drum Studio</a>
+      <a href="../open-mastering-studio/">Open Mastering Studio</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1 class="ptitle">Open Bass <span class="studio">Studio</span></h1>
+    <p class="tagline">A bass channel for electric bass, acoustic bass and MIDI bass instruments. It cleans up and evens out the bass, shapes its tone, makes it heard on small speakers, makes a MIDI bass sound played, and keeps it out of the kick's way so bass and drums work together.</p>
+    <ul class="badges">
+      <li>Free</li><li>Open source (AGPLv3)</li><li>VST3 + standalone app</li><li>Windows 64-bit</li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/aloomens/open-bass-studio/releases/latest">Download for Windows</a>
+      <a class="btn" href="https://github.com/aloomens/open-bass-studio">Source code on GitHub</a>
+      <span class="note">Get the <code>-win64.zip</code> from the latest release.</span>
+    </div>
+    <p class="beta-note">Linux: an experimental <a href="https://github.com/aloomens/open-bass-studio/releases/tag/v1.0.6-linux-beta">Linux beta</a> (VST3, LV2 and the standalone app) is available. Testers welcome: tell us how it works in the <a href="https://github.com/aloomens/open-bass-studio/discussions/1">Linux beta discussion</a>.</p>
+  </div>
+
+  <div class="wrap">
+    <figure class="shot">
+      <img src="../assets/img/open-bass-studio.png?v=1.0.6" alt="Open Bass Studio: the plugin window with the CLEAN, EVEN, TONE, TRANSLATE, REAL, POCKET and OUTPUT sections" width="1200" height="720">
+      <figcaption>Pick ELECTRIC, ACOUSTIC or SYNTH and every section gets its starting points for that source.</figcaption>
+    </figure>
+  </div>
+
+  <section class="wrap" aria-labelledby="chain">
+    <h2 id="chain">What it does</h2>
+    <p class="lead">Every section has an ON switch. Both channels get identical processing; Low Mono is the one stereo control.</p>
+    <div class="grid">
+      <div class="card"><h3>Clean</h3><ul>
+        <li><b>Low Cut</b> for rumble, <b>Boom</b> to tame a boomy note only while it booms, and <b>Piezo</b> to soften a piezo pickup's quack.</li>
+      </ul></div>
+      <div class="card"><h3>Even</h3><ul>
+        <li><b>Notes</b>: a note leveler that learns how loud each note usually is on your bass, and brings hot notes down and dead spots up. Your accents stay.</li>
+        <li>A compressor that stays clean even on a low E compressed hard.</li>
+      </ul></div>
+      <div class="card"><h3>Tone</h3><ul>
+        <li>Four bells for the bass: <b>Sub</b> (weight), <b>Low</b> (body), <b>Growl</b> (heard in a full mix) and <b>Click</b> (string and finger definition).</li>
+      </ul></div>
+      <div class="card"><h3>Translate</h3><ul>
+        <li>So the bass is heard on phones and laptops: <b>TUBE</b>, <b>AMP</b> or <b>FUZZ</b> harmonics added above a split, 8× oversampled. The low end stays the clean bass.</li>
+      </ul></div>
+      <div class="card"><h3>Real</h3><ul>
+        <li>For MIDI bass: each note gets a player's touch (level, brightness, attack, ring and a pitch that settles), with one pluck strength, two fingers, accents on the beat and lighter fast runs. It never moves a note in time, and every bounce sounds the same.</li>
+      </ul></div>
+      <div class="card"><h3>Pocket</h3><ul>
+        <li>With the kick (or the whole drum bus) on the sidechain input, the bass's lows dip just under each kick. Snares and cymbals hardly move it. <b>Low Mono</b> centers a stereo bass's low end.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="pair">
+    <h2 id="pair">With Open Drum Studio</h2>
+    <p class="lead">The two are made to work as a pair: put Open Bass Studio on the bass and <a href="../open-drum-studio/">Open Drum Studio</a> on the drum bus, and programmed bass and drums sound played. The README on GitHub has the step-by-step setup.</p>
+  </section>
+
+  <section class="wrap" aria-labelledby="install">
+    <h2 id="install">Install the plugin</h2>
+    <ol class="steps">
+      <li>Download <code>OpenBassStudio-x.y.z-win64.zip</code> from the <a href="https://github.com/aloomens/open-bass-studio/releases/latest">latest release</a> and unzip it.</li>
+      <li>Double-click <code>Install VST3.bat</code> and click Yes when Windows asks for permission. (Or copy the <code>Open Bass Studio.vst3</code> folder into <code>C:\Program Files\Common Files\VST3</code>.)</li>
+      <li>Rescan plugins in your DAW and put Open Bass Studio on your bass track or MIDI bass instrument.</li>
+    </ol>
+    <p>The standalone app lets you plug in and play, or play a bass recording through it and save it processed.</p>
+  </section>
+
+  <section class="wrap" aria-labelledby="help">
+    <h2 id="help">Help &amp; feedback</h2>
+    <p class="lead">Questions, ideas and problem reports are all welcome.</p>
+    <div class="grid">
+      <div class="card"><h3>Report a problem</h3><p>Fill in a <a href="https://github.com/aloomens/open-bass-studio/issues/new/choose">bug report</a> on GitHub (free GitHub account). Please include the Open Bass Studio version (next to the title), your DAW, your Windows version (or Linux distribution) and the steps that show the problem.</p></div>
+      <div class="card"><h3>Ideas and questions</h3><p>Ask in <a href="https://github.com/aloomens/open-bass-studio/discussions/categories/q-a">Discussions Q&amp;A</a>, or suggest a feature in <a href="https://github.com/aloomens/open-bass-studio/discussions/categories/ideas">Discussions Ideas</a>, where others can upvote it. You can also email.</p></div>
+      <div class="card"><h3>Email</h3><p><a href="mailto:openstudio.plugins@gmail.com?subject=Open%20Bass%20Studio">openstudio.plugins@gmail.com</a><br>For anything, especially if you don't have a GitHub account. Replies may take a few days.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="specs">
+    <h2 id="specs">Details</h2>
+    <table class="specs">
+      <tr><th>System</th><td>Windows, 64-bit. Any VST3 host; the app supports ASIO and Windows audio. Linux (beta): 64-bit, glibc 2.38 or newer (Ubuntu 24.04 or later); VST3, LV2 and an app for ALSA or JACK. The LV2 has no sidechain input, so Pocket needs the VST3 on Linux.</td></tr>
+      <tr><th>Latency</th><td>2.8 ms at 48 kHz (135 samples), reported to your DAW so it compensates.</td></tr>
+      <tr><th>Presets</th><td>Electric (Default, Warm Fingers, Pick Punch, Slap, Vintage Flatwound, Small Speakers, Fuzz Blend), Acoustic (Upright Pickup, Upright Mic, Bass Guitar) and Synth (MIDI Electric, MIDI Upright, Sub Bass, Stereo Synth), plus your own.</td></tr>
+      <tr><th>First start</th><td>Windows SmartScreen may warn that the app is from an unknown publisher (it isn't code-signed): click More info → Run anyway.</td></tr>
+      <tr><th>License</th><td>Free software under the GNU AGPLv3. Copyright © 2026 Al Oomens. Use it for anything; if you share it, include the source zip. No warranty.</td></tr>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Also free: <a href="../open-vocal-studio/">Open Vocal Studio</a> for lead vocals · <a href="../clean-tone-studio/">Clean Tone Studio</a> for clean guitar · <a href="../open-drum-studio/">Open Drum Studio</a> for drums · <a href="../open-mastering-studio/">Open Mastering Studio</a> for mastering.</p>
+    <p>Made by Al Oomens. <a href="https://github.com/aloomens/open-bass-studio">Source code</a> · <a href="https://github.com/aloomens/open-bass-studio/blob/main/LICENSE.txt">License (AGPLv3)</a> · <a href="https://github.com/aloomens/open-bass-studio/issues/new/choose">Report a problem</a> · <a href="https://github.com/aloomens/open-bass-studio/discussions">Discussions</a> · <a href="mailto:openstudio.plugins@gmail.com">openstudio.plugins@gmail.com</a></p>
+    <p>VST is a registered trademark of Steinberg Media Technologies GmbH. ASIO is a trademark of Steinberg Media Technologies GmbH.</p>
+  </div>
+</footer>
+</body>
+</html>

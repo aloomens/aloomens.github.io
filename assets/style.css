@@ -18,6 +18,8 @@
 .p-mastering { --accent: #4fc3f7; }
 .p-vocal     { --accent: #e39a6b; }
 .p-cleantone { --accent: #e8a54b; --accent-2: #6fc2c9; }
+.p-drum      { --accent: #e0894a; --accent-2: #6fc2c9; }
+.p-bass      { --accent: #9d7ff0; }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -104,7 +106,9 @@ code, kbd { font-family: Consolas, "Cascadia Mono", monospace; font-size: .9em; 
 .intro h1 { color: var(--title); font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; margin: 0; }
 .intro p { font-size: 1.15rem; max-width: 44rem; margin: 16px 0 0; }
 .intro p.beta-note { font-size: .95rem; max-width: 46rem; margin-top: 14px; }
-.products { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); }
+.products { display: grid; gap: 20px; grid-template-columns: repeat(6, 1fr); }
+.products .pcard { grid-column: span 2; }
+.products .pcard:nth-child(4):nth-last-child(2) { grid-column: 2 / span 2; }
 .pcard { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--edge); border-radius: 10px; overflow: hidden; text-decoration: none; color: var(--text); transition: border-color .15s, transform .15s; }
 .pcard:hover { border-color: var(--accent); transform: translateY(-2px); color: var(--text); }
 .pcard img { aspect-ratio: 16 / 10; object-fit: cover; object-position: left top; border-bottom: 1px solid var(--edge); }
@@ -123,6 +127,7 @@ footer a:hover { color: var(--title); }
 /* ---- Small screens ---- */
 @media (max-width: 900px) {
   .products { grid-template-columns: 1fr; }
+  .products .pcard, .products .pcard:nth-child(4):nth-last-child(2) { grid-column: auto; }
   .common { grid-template-columns: 1fr 1fr; }
   .feature { grid-template-columns: 1fr; }
 }

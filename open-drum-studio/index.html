@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Drum Studio: free drum channel plugin for Windows (VST3)</title>
+<meta name="description" content="A free drum channel for a drum track or a whole drum bus: transient shaping, drum EQ, glue compression, drive, room and humanize, with ANALYZE setting it up for your drums and style. VST3 plus standalone app.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<meta property="og:title" content="Open Drum Studio">
+<meta property="og:description" content="A free drum channel for a drum track or a whole drum bus, with ANALYZE. VST3 plus standalone app.">
+<meta property="og:image" content="https://aloomens.github.io/assets/img/open-drum-studio.png">
+</head>
+<body class="p-drum">
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../">Al Oomens <span>· audio plugins</span></a>
+    <nav class="nav" aria-label="Products">
+      <a href="../open-vocal-studio/">Open Vocal Studio</a>
+      <a href="../clean-tone-studio/">Clean Tone Studio</a>
+      <a href="../open-bass-studio/">Open Bass Studio</a>
+      <a href="../open-drum-studio/" aria-current="page">Open Drum Studio</a>
+      <a href="../open-mastering-studio/">Open Mastering Studio</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1 class="ptitle">Open Drum <span class="studio">Studio</span></h1>
+    <p class="tagline">A drum channel for a drum track or a whole drum bus. It shapes the hits, EQs and glues the kit, adds weight and a room, makes programmed drums sound played, and helps the drums sit in the mix. ANALYZE listens to your drums and sets everything for the style you pick.</p>
+    <ul class="badges">
+      <li>Free</li><li>Open source (AGPLv3)</li><li>VST3 + standalone app</li><li>Windows 64-bit</li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/aloomens/open-drum-studio/releases/latest">Download for Windows</a>
+      <a class="btn" href="https://github.com/aloomens/open-drum-studio">Source code on GitHub</a>
+      <span class="note">Get the <code>-win64.zip</code> from the latest release.</span>
+    </div>
+    <p class="beta-note">Linux: an experimental <a href="https://github.com/aloomens/open-drum-studio/releases/tag/v1.0.6-linux-beta">Linux beta</a> (VST3, LV2 and the standalone app) is available. Testers welcome: tell us how it works in the <a href="https://github.com/aloomens/open-drum-studio/discussions/1">Linux beta discussion</a>.</p>
+  </div>
+
+  <div class="wrap">
+    <figure class="shot">
+      <img src="../assets/img/open-drum-studio.png?v=1.0.6" alt="Open Drum Studio: the plugin window with the SHAPE, TONE, GLUE, DRIVE, ROOM, REAL, FIT and OUTPUT sections" width="1200" height="720">
+      <figcaption>Pick a style, click ANALYZE, play the drums: every section is set for your kit.</figcaption>
+    </figure>
+  </div>
+
+  <section class="wrap" aria-labelledby="analyze">
+    <h2 id="analyze">ANALYZE and the styles</h2>
+    <p class="lead">Pick a style (Natural, Rock, Pop, Funk/Soul, Jazz, Metal, Hip-hop, Electronic, Acoustic/Worship or Singer/Songwriter), click ANALYZE, play 10 to 30 seconds of the drums and click it again.</p>
+    <div class="grid">
+      <div class="card"><h3>What it measures</h3><p>The kit's spectral balance, the kick's fundamental and the most resonant box frequency; whether it's a full kit or a single drum, the level of typical hits, the tempo, and whether the drums are programmed (identical repeated hits).</p></div>
+      <div class="card"><h3>What it sets</h3><p>The EQ moves toward the style's balance (never more than a few dB), the glue compressor is set from your hits and timed to the tempo, and programmed drums get more REAL and a little more ROOM.</p></div>
+      <div class="card"><h3>Try other styles</h3><p>Each style is tailored to the same analysis, so there's no need to analyze again. The analysis is saved with your project.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="chain">
+    <h2 id="chain">What it does</h2>
+    <p class="lead">Every section has an ON switch. Both channels get identical processing; the room is stereo by design.</p>
+    <div class="grid">
+      <div class="card"><h3>Shape</h3><ul>
+        <li>A transient shaper: <b>Attack</b> for more or less punch, <b>Sustain</b> for a fuller or tighter ring-out.</li>
+        <li>Works on the whole kit, the kick, the snare and toms, or the cymbals. It reacts to the shape of each hit, not its level.</li>
+      </ul></div>
+      <div class="card"><h3>Tone</h3><ul>
+        <li><b>Thump</b> for the kick's fundamental, <b>Box</b> for the cardboard sound, <b>Crack</b>, <b>Air</b>, Low Cut and High Cut, with the curve drawn above the knobs.</li>
+      </ul></div>
+      <div class="card"><h3>Glue</h3><ul>
+        <li>A stereo-linked bus compressor with a Mix control for parallel compression and a sidechain filter, so the kick doesn't pump the whole kit.</li>
+      </ul></div>
+      <div class="card"><h3>Drive</h3><ul>
+        <li><b>TAPE</b>, <b>CONSOLE</b> or <b>CLIP</b> saturation, 8× oversampled. Small signals pass clean; the peaks are what get softened.</li>
+      </ul></div>
+      <div class="card c2"><h3>Room</h3><ul>
+        <li>A short, wide room for the kit, fed from above 150 Hz so the kick doesn't boom in it. This is what puts dry or programmed drums in a space.</li>
+      </ul></div>
+      <div class="card"><h3>Real</h3><ul>
+        <li>Gives every hit of kick, snare and cymbals a small change in level and tone, so repeated samples stop sounding like a machine gun. Random but repeatable: every bounce sounds the same.</li>
+      </ul></div>
+      <div class="card"><h3>Fit</h3><ul>
+        <li><b>Low Mono</b> for a centered low end, <b>Tight</b> to leave room for the bass, <b>Cymbals</b> to tame crashes, and <b>Duck</b> to make room for a bass or vocal on the sidechain input.</li>
+      </ul></div>
+      <div class="card"><h3>Output</h3><ul>
+        <li>Input, Output and a true-peak <b>Ceiling</b> limiter, with meters. <b>PROCESSED | ORIGINAL</b> lets you hear the untouched drums at the same loudness.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="pair">
+    <h2 id="pair">With Open Bass Studio</h2>
+    <p class="lead">The two are made to work as a pair: put Open Drum Studio on the drum bus and <a href="../open-bass-studio/">Open Bass Studio</a> on the bass, and programmed bass and drums sound played. The README on GitHub has the step-by-step setup.</p>
+  </section>
+
+  <section class="wrap" aria-labelledby="install">
+    <h2 id="install">Install the plugin</h2>
+    <ol class="steps">
+      <li>Download <code>OpenDrumStudio-x.y.z-win64.zip</code> from the <a href="https://github.com/aloomens/open-drum-studio/releases/latest">latest release</a> and unzip it.</li>
+      <li>Double-click <code>Install VST3.bat</code> and click Yes when Windows asks for permission. (Or copy the <code>Open Drum Studio.vst3</code> folder into <code>C:\Program Files\Common Files\VST3</code>.)</li>
+      <li>Rescan plugins in your DAW and put Open Drum Studio on a drum track or your drum bus.</li>
+    </ol>
+    <p>The standalone app plays a drum recording through Open Drum Studio, analyzes it, and saves it processed.</p>
+  </section>
+
+  <section class="wrap" aria-labelledby="help">
+    <h2 id="help">Help &amp; feedback</h2>
+    <p class="lead">Questions, ideas and problem reports are all welcome.</p>
+    <div class="grid">
+      <div class="card"><h3>Report a problem</h3><p>Fill in a <a href="https://github.com/aloomens/open-drum-studio/issues/new/choose">bug report</a> on GitHub (free GitHub account). Please include the Open Drum Studio version (next to the title), your DAW, your Windows version (or Linux distribution) and the steps that show the problem.</p></div>
+      <div class="card"><h3>Ideas and questions</h3><p>Ask in <a href="https://github.com/aloomens/open-drum-studio/discussions/categories/q-a">Discussions Q&amp;A</a>, or suggest a feature in <a href="https://github.com/aloomens/open-drum-studio/discussions/categories/ideas">Discussions Ideas</a>, where others can upvote it. You can also email.</p></div>
+      <div class="card"><h3>Email</h3><p><a href="mailto:openstudio.plugins@gmail.com?subject=Open%20Drum%20Studio">openstudio.plugins@gmail.com</a><br>For anything, especially if you don't have a GitHub account. Replies may take a few days.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="specs">
+    <h2 id="specs">Details</h2>
+    <table class="specs">
+      <tr><th>System</th><td>Windows, 64-bit. Any VST3 host. Linux (beta): 64-bit, glibc 2.38 or newer (Ubuntu 24.04 or later); VST3, LV2 and an app for ALSA or JACK. The LV2 has no sidechain input, so Duck needs the VST3 on Linux.</td></tr>
+      <tr><th>Latency</th><td>8.6 ms at 48 kHz (415 samples), reported to your DAW so it compensates.</td></tr>
+      <tr><th>Presets</th><td>The ten styles, plus your own, shared by the plugin and the app.</td></tr>
+      <tr><th>First start</th><td>Windows SmartScreen may warn that the app is from an unknown publisher (it isn't code-signed): click More info → Run anyway.</td></tr>
+      <tr><th>License</th><td>Free software under the GNU AGPLv3. Copyright © 2026 Al Oomens. Use it for anything; if you share it, include the source zip. No warranty.</td></tr>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Also free: <a href="../open-vocal-studio/">Open Vocal Studio</a> for lead vocals · <a href="../clean-tone-studio/">Clean Tone Studio</a> for clean guitar · <a href="../open-bass-studio/">Open Bass Studio</a> for bass · <a href="../open-mastering-studio/">Open Mastering Studio</a> for mastering.</p>
+    <p>Made by Al Oomens. <a href="https://github.com/aloomens/open-drum-studio">Source code</a> · <a href="https://github.com/aloomens/open-drum-studio/blob/main/LICENSE.txt">License (AGPLv3)</a> · <a href="https://github.com/aloomens/open-drum-studio/issues/new/choose">Report a problem</a> · <a href="https://github.com/aloomens/open-drum-studio/discussions">Discussions</a> · <a href="mailto:openstudio.plugins@gmail.com">openstudio.plugins@gmail.com</a></p>
+    <p>VST is a registered trademark of Steinberg Media Technologies GmbH. ASIO is a trademark of Steinberg Media Technologies GmbH.</p>
+  </div>
+</footer>
+</body>
+</html>
